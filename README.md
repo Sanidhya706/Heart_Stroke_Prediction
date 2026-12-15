@@ -1,85 +1,63 @@
-❤️ Heart Stroke Prediction
+# ❤️ Heart Stroke Prediction
 
-A Machine Learning project that predicts the likelihood of a heart stroke/disease based on patient health metrics. This project covers the complete end-to-end ML pipeline—from Exploratory Data Analysis (EDA) and model comparison to deploying an interactive web application using Streamlit.
+A Machine Learning project that predicts the likelihood of a heart stroke/disease based on patient health metrics. This project covers the complete end-to-end ML pipeline—from Exploratory Data Analysis (EDA) and model comparison to deploying an interactive web application using **Streamlit**.
 
-📌 Project Overview
+## 📌 Project Overview
 
-Cardiovascular diseases are among the leading causes of mortality worldwide. Early detection can significantly improve patient outcomes. In this project, we analyze the heart.csv dataset, build and evaluate five different machine learning models, select the best-performing model (Logistic Regression), and deploy it as a user-friendly web interface.
+Cardiovascular diseases are among the leading causes of mortality worldwide. Early detection can significantly improve patient outcomes. In this project, we analyze the `heart.csv` dataset, build and evaluate five different machine learning models, select the best-performing model (**Logistic Regression**), and deploy it as a user-friendly web interface.
 
-🛠️ Tech Stack & Libraries
+## 🛠️ Tech Stack & Libraries
 
-Data Manipulation & Analysis: NumPy, Pandas
+* **Data Manipulation & Analysis:** `NumPy`, `Pandas`
+* **Data Visualization:** `Matplotlib`, `Seaborn`
+* **Machine Learning & Preprocessing:** `Scikit-learn`
+* **Model Serialization:** `Joblib`
+* **Web Interface / Deployment:** `Streamlit`
 
-Data Visualization: Matplotlib, Seaborn
+## 🔄 Project Workflow
 
-Machine Learning & Preprocessing: Scikit-learn
+1. **Data Collection & Cleaning**
 
-Model Serialization: Joblib
+   * Loaded the `heart.csv` dataset.
+   * Handled missing values, duplicates, and checked data types to ensure a clean dataset for analysis.
+2. **Exploratory Data Analysis (EDA) & Visualization**
 
-Web Interface / Deployment: Streamlit
+   * Explored feature distributions and relationships between health indicators and heart stroke risk using a variety of visualizations:
 
-🔄 Project Workflow
+     * Bar Charts & Count Plots
+     * Histograms & Distribution Plots
+     * Box Plots & Violin Plots (for outlier detection and distribution comparison)
+     * Correlation Heatmaps
+3. **Feature Engineering & Preprocessing**
 
-Data Collection & Cleaning
+   * **Encoding:** Converted categorical variables into numerical format.
+   * **Feature Scaling:** Standardized numerical features to ensure optimal model performance.
+4. **Model Building & Evaluation**
 
-Loaded the heart.csv dataset.
+   * Trained and tested **5 different machine learning models**:
 
-Handled missing values, duplicates, and checked data types to ensure a clean dataset for analysis.
+     * **Logistic Regression**
+     * **K-Nearest Neighbors (KNN)**
+     * **Decision Tree**
+     * **Support Vector Machine (SVM)**
+     * **Naive Bayes**
+   * Evaluated each model using comprehensive classification metrics:
 
-Exploratory Data Analysis (EDA) & Visualization
+     * Accuracy Score
+     * Classification Report (Precision, Recall, F1-Score)
+     * Confusion Matrix
+   * **Best Model:** After comparing all five models, **Logistic Regression** achieved the best overall performance.
+5. **Model Serialization**
 
-Explored feature distributions and relationships between health indicators and heart stroke risk using a variety of visualizations:
+   * Saved the trained Logistic Regression model and preprocessing objects (e.g., scaler/encoder) as `.pkl` files using `Joblib` from the Jupyter Notebook (`.ipynb`).
+6. **Web Application Deployment**
 
-Bar Charts & Count Plots
+   * Built an interactive web interface in `app.py` using **Streamlit**.
+   * Connected the exported `.pkl` files to `app.py` to allow users to input patient details and receive real-time heart stroke predictions.
 
-Histograms & Distribution Plots
+## 📂 Project Structure
 
-Box Plots & Violin Plots (for outlier detection and distribution comparison)
-
-Correlation Heatmaps
-
-Feature Engineering & Preprocessing
-
-Encoding: Converted categorical variables into numerical format.
-
-Feature Scaling: Standardized numerical features to ensure optimal model performance.
-
-Model Building & Evaluation
-
-Trained and tested 5 different machine learning models:
-
-Logistic Regression
-
-K-Nearest Neighbors (KNN)
-
-Decision Tree
-
-Support Vector Machine (SVM)
-
-Naive Bayes
-
-Evaluated each model using comprehensive classification metrics:
-
-Accuracy Score
-
-Classification Report (Precision, Recall, F1-Score)
-
-Confusion Matrix
-
-Best Model: After comparing all five models, Logistic Regression achieved the best overall performance.
-
-Model Serialization
-
-Saved the trained Logistic Regression model and preprocessing objects (e.g., scaler/encoder) as .pkl files using Joblib from the Jupyter Notebook (.ipynb).
-
-Web Application Deployment
-
-Built an interactive web interface in app.py using Streamlit.
-
-Connected the exported .pkl files to app.py to allow users to input patient details and receive real-time heart stroke predictions.
-
-📂 Project Structure
-
+```
 ├── heart.csv                  # Dataset
 ├── heart_disease.ipynb        # Jupyter Notebook (EDA, Preprocessing, Training, Evaluation)
 ├── model.pkl                  # Serialized Logistic Regression model (generated via Joblib)
@@ -87,43 +65,41 @@ Connected the exported .pkl files to app.py to allow users to input patient deta
 ├── app.py                     # Streamlit web application
 ├── requirements.txt           # Project dependencies
 └── README.md                  # Project documentation
+```
 
+*(Note: Update the `.pkl` and `.ipynb` filenames above if they differ in your repository.)*
 
+## 🚀 Getting Started
 
-(Note: Update the .pkl and .ipynb filenames above if they differ in your repository.)
+### 1. Clone the Repository
 
-🚀 Getting Started
-
-1. Clone the Repository
-
+```
 git clone https://github.com/your-username/heart-stroke-prediction.git
 cd heart-stroke-prediction
+```
 
-
-
-2. Install Dependencies
+### 2. Install Dependencies
 
 Make sure you have Python installed, then install the required libraries:
 
+```
 pip install numpy pandas matplotlib seaborn scikit-learn streamlit joblib
+```
 
+*(Or if you have a `requirements.txt` file: `pip install -r requirements.txt`)*
 
-
-(Or if you have a requirements.txt file: pip install -r requirements.txt)
-
-3. Run the Streamlit Web App
+### 3. Run the Streamlit Web App
 
 Launch the web interface by running:
 
+```
 streamlit run app.py
-
-
+```
 
 The application will open automatically in your default web browser.
 
-🤝 Contributing
+## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a pull request.
-
 
 # Access the live app here (https://heartstrokeprediction-gjrcrpjwxvp4e3satrtlnx.streamlit.app/)
