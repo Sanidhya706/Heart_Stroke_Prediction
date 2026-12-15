@@ -59,8 +59,8 @@ Cardiovascular diseases are among the leading causes of mortality worldwide. Ear
 
 ```
 ├── heart.csv                  # Dataset
-├── heart_disease.ipynb        # Jupyter Notebook (EDA, Preprocessing, Training, Evaluation)
-├── model.pkl                  # Serialized Logistic Regression model (generated via Joblib)
+├── heart.ipynb                # Jupyter Notebook (EDA, Preprocessing, Training, Evaluation)
+├── LogisticRegression.pkl     # Serialized Logistic Regression model (generated via Joblib)
 ├── scaler.pkl                 # Serialized Scaler/Preprocessor (generated via Joblib)
 ├── app.py                     # Streamlit web application
 ├── requirements.txt           # Project dependencies
@@ -101,5 +101,7 @@ The application will open automatically in your default web browser.
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a pull request.
+
+                           ```OR```
 
 # Access the live app here (https://heartstrokeprediction-gjrcrpjwxvp4e3satrtlnx.streamlit.app/)
