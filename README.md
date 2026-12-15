@@ -102,6 +102,6 @@ The application will open automatically in your default web browser.
 
 Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a pull request.
 
-                           ```OR```
+# OR
 
 # Access the live app here (https://heartstrokeprediction-gjrcrpjwxvp4e3satrtlnx.streamlit.app/)
